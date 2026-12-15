@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Emblema estilizado de microfone / campo esmeralda -->
+    <path
+        android:fillColor="#00E676"
+        android:pathData="M54,28c-6.63,0 -12,5.37 -12,12v14c0,6.63 5.37,12 12,12s12,-5.37 12,-12V40C66,33.37 60.63,28 54,28z" />
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#00E676"
+        android:strokeWidth="4.5"
+        android:strokeLineCap="round"
+        android:pathData="M34,54c0,11.05 8.95,20 20,20s20,-8.95 20,-20" />
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#00E676"
+        android:strokeWidth="4.5"
+        android:strokeLineCap="round"
+        android:pathData="M54,74v10M43,84h22" />
+</vector>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="stadium_bg">#090B0E</color>
+    <color name="stadium_surface">#12161D</color>
+    <color name="stadium_emerald">#00E676</color>
+</resources>

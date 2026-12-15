@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.NarraGolAI" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/stadium_bg</item>
+        <item name="android:statusBarColor">@color/stadium_bg</item>
+        <item name="android:navigationBarColor">@color/stadium_surface</item>
+    </style>
+</resources>

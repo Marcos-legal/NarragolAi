@@ -1,0 +1,6 @@
+{
+  "name": "NarraGol AI",
+  "description": "Sua partida. Sua torcida. Sua narração. Aplicativo esportivo com narração neural humana em português brasileiro, efeitos de torcida e simulação interativa de partidas.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
