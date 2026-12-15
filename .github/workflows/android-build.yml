@@ -26,6 +26,8 @@ jobs:
 
       - name: Configurar Android SDK
         uses: android-actions/setup-android@v3
+        with:
+          packages: "platform-tools"
 
       - name: Instalar Android Platform 35 e Build Tools 35.0.0
         run: |
